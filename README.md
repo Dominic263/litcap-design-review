@@ -92,7 +92,7 @@ Three packs with App Store prices, the promises, one Buy button.
 Direct image: https://raw.githubusercontent.com/Dominic263/litcap-design-review/main/screens/10-buy.jpg
 
 ## App Store screenshots
-The current set of eight. The phone screens inside them were captured before the design rules above, so they show an older, more colourful app. App Store rules keep prices, "free" and other apps' names out of these.
+The current set of eight, re-taken from the current app build. App Store rules keep prices, "free" and other apps' names out of these.
 
 ### 1. Auto captions (hero)
 ![1. Auto captions (hero)](https://raw.githubusercontent.com/Dominic263/litcap-design-review/main/store/01-captions.jpg)
