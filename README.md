@@ -10,14 +10,14 @@ LitCap is an iPhone app that adds word-by-word captions to videos, made on the p
 - Audience: young creators, roughly 16–28, posting short vertical videos.
 
 ## Design rules applied in this version
-- Pink-to-orange gradient only on the money actions: New video, Export video, Add minutes, Buy.
+- Pink-to-orange gradient only on the big money actions: New video, Export video, Add minutes, Buy. Small bar actions (the editor's Export) are solid pink.
 - Solid pink #FF2E63 means selected or active: tabs, tools, picked look, size, pack, play button.
 - Icons and text in plum ink #1E1424; selected rows get a pale pink fill and pink border.
 - Green only for good news (ticks, No watermark). Red only for Delete.
 - The user's video and caption looks carry the colour; the interface stays calm.
 
 ## Please judge
-1. Is the visual hierarchy clear on each screen? What should a first-time user see first?
+1. (Round 2: after your 9/10 review we enlarged the editor preview, made one shared selected style, shrank the home look tiles so the hero leads, and set nothing under 12pt.) Is the visual hierarchy clear on each screen? What should a first-time user see first?
 2. Does it look premium and like one app, or still busy?
 3. Is the editor easy for someone who has never edited video?
 4. Do the App Store screenshots make you want to download it? Which one would you lead with?
